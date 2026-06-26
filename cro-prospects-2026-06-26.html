@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CRO Weekly Prospect Pack · Purely Personal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rethink+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --primary:#E8294C; --primary-light:#F5607A;
+    --black:#0A0A0A; --ink:#15151A; --white:#FFFFFF; --off-white:#F8F7F5;
+    --gray:#E4E3E0; --gray-text:#5b5b62; --gray-light:#F2F1EE;
+    --good:#16A34A; --warn:#D97706; --bad:#DC2626;
+    --r-md:14px; --r-lg:22px; --pill:9999px;
+    --sh:0 1px 2px rgba(0,0,0,.04),0 8px 28px rgba(0,0,0,.06);
+    --grad:linear-gradient(135deg, color-mix(in srgb,var(--primary) 78%, #000) 0%, var(--primary) 48%, var(--primary-light) 100%);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{font-family:'Rethink Sans',sans-serif;background:radial-gradient(80% 60% at 96% -12%, color-mix(in srgb,var(--primary) 14%, transparent), transparent 60%), radial-gradient(60% 50% at 0% 6%, color-mix(in srgb,var(--primary-light) 10%, transparent), transparent 55%), var(--off-white);background-attachment:fixed;color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;}
+  .doc{max-width:980px;margin:0 auto;padding:34px 22px 70px;}
+  .ohead{border-radius:var(--r-md);padding:26px 28px;margin-bottom:22px;color:#fff;background:var(--grad);box-shadow:0 16px 42px color-mix(in srgb,var(--primary) 30%, transparent);position:relative;overflow:hidden;}
+  .ohead::after{content:"";position:absolute;width:240px;height:240px;border-radius:50%;background:rgba(255,255,255,.10);top:-120px;right:-60px;pointer-events:none;}
+  .ohead .k{font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.82;font-weight:600;}
+  .ohead h1{font-size:clamp(22px,4vw,30px);font-weight:800;letter-spacing:-.02em;margin:5px 0 3px;}
+  .ohead .d{font-size:13px;opacity:.85;}
+  .sec{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--gray-text);font-weight:700;margin:24px 0 12px;}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+  .stat{background:#fff;border:1px solid var(--gray);border-radius:var(--r-md);box-shadow:var(--sh);padding:18px 20px;position:relative;overflow:hidden;}
+  .stat::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--grad);}
+  .stat .l{font-size:12px;color:var(--gray-text);} .stat .n{font-size:34px;font-weight:800;letter-spacing:-.02em;margin-top:4px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+  .pcard{background:#fff;border:1px solid var(--gray);border-radius:var(--r-md);box-shadow:var(--sh);padding:16px 18px;}
+  .pcard .ph{display:flex;align-items:center;gap:10px;margin-bottom:8px;}
+  .pcard .nm{font-weight:700;font-size:15px;} .pcard .rl{font-size:12px;color:var(--gray-text);}
+  .pcard .dm{font-size:13px;background:var(--gray-light);border-radius:10px;padding:10px 12px;margin:10px 0;}
+  .pcard .meta{font-size:12px;color:var(--gray-text);margin-top:4px;}
+  .pcard details{margin-top:8px;font-size:13px;}
+  .pcard summary{cursor:pointer;font-weight:600;color:var(--primary);font-size:12px;}
+  .pcard .seqitem{padding:7px 0;border-bottom:1px solid var(--gray-light);}
+  .pcard .seqitem:last-child{border-bottom:none;}
+  .pcard .seqlabel{font-size:11px;font-weight:700;color:var(--gray-text);text-transform:uppercase;letter-spacing:.04em;}
+  .tagi{font-size:11px;font-weight:700;padding:2px 9px;border-radius:var(--pill);margin-left:auto;white-space:nowrap;}
+  .t-grn{background:#e7f6ee;color:var(--good);} .t-amb{background:#fdf1de;color:var(--warn);} .t-blue{background:#e6f0fc;color:#1E6FE0;}
+  .note{background:linear-gradient(135deg, var(--ink) 0%, color-mix(in srgb,var(--primary) 26%, var(--ink)) 100%);color:#fff;border-radius:var(--r-md);padding:18px 22px;font-size:15px;margin-top:6px;box-shadow:0 14px 36px rgba(0,0,0,.16);}
+  .note b{color:var(--primary-light);}
+  footer{text-align:center;padding:30px 22px 10px;color:var(--gray-text);font-size:13px;}
+  footer b{color:var(--ink);}
+  @media(max-width:640px){.grid2,.grid3{grid-template-columns:1fr;}}
+</style>
+</head>
+<body data-theme="standard">
+  <div class="doc">
+
+    <div class="ohead"><div class="k">CRO · Weekly prospect pack</div><h1>10 matched. 1 hot.</h1><div class="d">Sourced from your ICP, Bangkok and Thailand based ambitious professionals and founders · DMs drafted, nothing sent</div></div>
+
+    <div class="grid3">
+      <div class="stat"><div class="l">Prospects</div><div class="n"><span class="count" data-to="10">0</span></div></div>
+      <div class="stat"><div class="l">Hot</div><div class="n" style="color:var(--good)"><span class="count" data-to="1">0</span></div></div>
+      <div class="stat"><div class="l">DMs drafted</div><div class="n"><span class="count" data-to="50">0</span></div></div>
+    </div>
+
+    <div class="sec">A note on this list</div>
+    <div class="pcard">Your real funnel runs through the 2-day seminar and Google Ads, not cold LinkedIn outreach. These 10 are sourced LinkedIn profiles matching your ICP geography and seniority (Bangkok and Thailand, founders and senior executives). No posting history was available from the connector, so Conversation Temperature is read from profile tone, not recent activity. Treat these as warm relationship-building, not a replacement for the seminar pipeline.</div>
+
+    <div class="sec">The prospects</div>
+    <div class="grid2">
+
+      <div class="pcard">
+        <div class="ph"><div><div class="nm">Herve Lacorne</div><div class="rl">Founder &amp; CEO, World KYC · Bangkok</div></div><span class="tagi t-amb" style="margin-left:auto">warm</span></div>
+        <div class="meta">Fit 8/10 · Analytical · Peer Opener</div>
+        <div style="font-size:13px;color:var(--gray-text)">Signal: 7+ years building global trust infrastructure in Web3 and digital identity. Reflective, philosophical about section, "trust is the foundation of real business."</div>
+        <div class="dm"><b>Connection:</b> Herve, I work with founders across Asia on the part of the business nobody scopes for, the founder's own head. Your trust infrastructure work caught my eye. Would like to connect.</div>
+        <details><summary>Full 5-message sequence</summary>
+          <div class="seqitem"><div class="seqlabel">2. Icebreaker</div>You build trust infrastructure for the world. Who builds it for you when the markets move fast? Genuinely curious how you stay grounded running World KYC.</div>
+          <div class="seqitem"><div class="seqlabel">3. Value-add (day 2-3)</div>Read your line about privacy-preserving accountability again. Most founders I meet in this space optimise the system and forget to audit themselves the same way. Does that ring true for you?</div>
+          <div class="seqitem"><div class="seqlabel">4. Pivot (day 5-7)</div>Different question. After 7 years building World KYC, what's the one belief about growth you've had to unlearn?</div>
+          <div class="seqitem"><div class="seqlabel">5. Clean exit (day 10-12)</div>No pressure to reply, Herve. If the question ever sits with you, my door's open. Wishing World KYC a strong year ahead.</div>
+        </details>
+      </div>
+
+      <div class="pcard">
+        <div class="ph"><div><div class="nm">Patrick Donovan</div><div class="rl">Managing Director, Remote Solutions · Bangkok</div></div><span class="tagi t-blue" style="margin-left:auto">cold</span></div>
+        <div class="meta">Fit 7/10 · Driver · Directness Play</div>
+        <div style="font-size:13px;color:var(--gray-text)">Signal: 15+ years in recruitment across Europe, now running offshore hiring and payroll solutions in the Philippines from Bangkok.</div>
+        <div class="dm"><b>Connection:</b> Patrick, 15 years across two continents in recruitment is a serious track record. I work with senior operators in Asia on what's underneath the scaling pressure. Would like to connect.</div>
+        <details><summary>Full 5-message sequence</summary>
+          <div class="seqitem"><div class="seqlabel">2. Icebreaker</div>15 years bridging Europe and the Philippines for hiring. What's the part of running Remote Solutions that nobody asks you about?</div>
+          <div class="seqitem"><div class="seqlabel">3. Value-add (day 2-3)</div>Most MDs I talk to in the staffing space carry the stress of other people's hiring decisions every single day. Does that match your experience running the Bangkok side?</div>
+          <div class="seqitem"><div class="seqlabel">4. Pivot (day 5-7)</div>Patrick, quick one. What would you say is the one decision that changed the trajectory of Remote Solutions the most?</div>
+          <div class="seqitem"><div class="seqlabel">5. Clean exit (day 10-12)</div>I'll leave it here for now, Patrick. If that question ever crosses your mind again, I'm around. All the best with the growth.</div>
+        </details>
+      </div>
+
+      <div class="pcard">
+        <div class="ph"><div><div class="nm">Stefan Hermes</div><div class="rl">MD &amp; Founder, HTC Global · Chairman, APBA</div></div><span class="tagi t-blue" style="margin-left:auto">cold</span></div>
+        <div class="meta">Fit 8/10 · Driver · Directness Play</div>
+        <div style="font-size:13px;color:var(--gray-text)">Signal: Became Chairman of the Asian PU Business Association less than 2 years into running HTC Global. Fast rise in a niche industry.</div>
+        <div class="dm"><b>Connection:</b> Stefan, chairing APBA less than 2 years into HTC Global is a fast climb in a niche industry. I work with operators in Thailand on what it takes to sustain that pace. Would like to connect.</div>
+        <details><summary>Full 5-message sequence</summary>
+          <div class="seqitem"><div class="seqlabel">2. Icebreaker</div>From founding HTC Global to chairing APBA in under two years. That's a pace most people can't sustain. How are you protecting your own energy through it?</div>
+          <div class="seqitem"><div class="seqlabel">3. Value-add (day 2-3)</div>Polyurethane is one of those industries nobody talks about until margins get tight. What's the hardest part of strengthening operational efficiency right now?</div>
+          <div class="seqitem"><div class="seqlabel">4. Pivot (day 5-7)</div>Stefan, different angle. Running HTC and chairing APBA at the same time, what's had to get sacrificed?</div>
+          <div class="seqitem"><div class="seqlabel">5. Clean exit (day 10-12)</div>I'll step back for now, Stefan. The door's open whenever you want to pick this up. Wishing HTC and APBA a strong year.</div>
+        </details>
+      </div>
+
+      <div class="pcard">
+        <div class="ph"><div><div class="nm">Maarten Geraets</div><div class="rl">Managing Director, East-West Seed · Bangkok</div></div><span class="tagi t-amb" style="margin-left:auto">warm</span></div>
+        <div class="meta">Fit 7/10 · Expressive · Peer Opener</div>
+        <div style="font-size:13px;color:var(--gray-text)">Signal: Newly 10 months into a Managing Director role with a big stated mandate, "ignite positive change in the future of food."</div>
+        <div class="dm"><b>Connection:</b> Maarten, "ignite positive change in the future of food" is a real mandate to carry. I work with leaders in Asia on the inner side of exactly that kind of pressure. Would like to connect.</div>
+        <details><summary>Full 5-message sequence</summary>
+          <div class="seqitem"><div class="seqlabel">2. Icebreaker</div>Ten months into East-West Seed with a mandate this big. What's surprised you most about the role so far?</div>
+          <div class="seqitem"><div class="seqlabel">3. Value-add (day 2-3)</div>You wrote about believing in optimism and collaboration to fix food sustainability. Big picture work like that can be lonely some days. True for you?</div>
+          <div class="seqitem"><div class="seqlabel">4. Pivot (day 5-7)</div>Maarten, separate question. What does "emerging consumers" actually mean for the decisions you're making this quarter?</div>
+          <div class="seqitem"><div class="seqlabel">5. Clean exit (day 10-12)</div>I'll leave it there, Maarten. If the question lingers, you know where to find me. Good luck with the mandate.</div>
+        </details>
+      </div>
+
+      <div class="pcard">
+        <div class="ph"><div><div class="nm">Kim Muurholm Jurgensen</div><div class="rl">Director, QSC Audio APAC + Q-SYS AU/NZ</div></div><span class="tagi t-blue" style="margin-left:auto">cold</span></div>
+        <div class="meta">Fit 5/10 · Analytical · Pattern Interrupt</div>
+        <div style="font-size:13px;color:var(--gray-text)">Signal: Running three regions at once, APAC, Australia, and New Zealand, after decades in APAC sales since the late 1990s.</div>
+        <div class="dm"><b>Connection:</b> Kim, three regions at once after 25+ years in APAC sales is a lot of plates spinning. I work with senior operators on what keeps that sustainable. Would like to connect.</div>
+        <details><summary>Full 5-message sequence</summary>
+          <div class="seqitem"><div class="seqlabel">2. Icebreaker</div>QSC, Q-SYS, three regions, one person. How do you decide what gets your attention first on a Monday?</div>
+          <div class="seqitem"><div class="seqlabel">3. Value-add (day 2-3)</div>25+ years in APAC since the late 90s is rare longevity in audio sales. What's changed the most about the buyers you sell to?</div>
+          <div class="seqitem"><div class="seqlabel">4. Pivot (day 5-7)</div>Kim, switching gears. Covering AU, NZ and APAC together, what's the one thing you've stopped trying to do perfectly?</div>
+          <div class="seqitem"><div class="seqlabel">5. Clean exit (day 10-12)</div>I'll leave it there, Kim. Door's open if you ever want to pick the thread back up. All the best across the regions.</div>
+        </details>
+      </div>
+
+      <div class="pcard">
+        <div class="ph"><div><div class="nm">Andrew Smart</div><div class="rl">4x Founder · Co-Founder, Slator · Bangkok</div></div><span class="tagi t-amb" style="margin-left:auto">warm</span></div>
+        <div class="meta">Fit 9/10 · Driver · Peer Opener</div>
+        <div style="font-size:13px;color:var(--gray-text)">Signal: Self-identifies as "4x Founder," 25+ years across media, internet and financial services, now 2.5 years into Slator.</div>
+        <div class="dm"><b>Connection:</b> Andrew, four founder exits before this one is a track record most people only talk about. I work with founders in Asia on the part that doesn't show up in the bio. Would like to connect.</div>
+        <details><summary>Full 5-message sequence</summary>
+          <div class="seqitem"><div class="seqlabel">2. Icebreaker</div>Four founder exits before Slator. What did number four teach you that the first three didn't?</div>
+          <div class="seqitem"><div class="seqlabel">3. Value-add (day 2-3)</div>25 years across media, internet, and financial services is a wide range to navigate. Which one of those worlds changed you the most as an operator?</div>
+          <div class="seqitem"><div class="seqlabel">4. Pivot (day 5-7)</div>Andrew, different question. After four companies, what's the pattern you still catch yourself repeating?</div>
+          <div class="seqitem"><div class="seqlabel">5. Clean exit (day 10-12)</div>I'll leave that one with you, Andrew. Door's open whenever. Good luck with Slator.</div>
+        </details>
+      </div>
+
+      <div class="pcard">
+        <div class="ph"><div><div class="nm">Dereck Hoogenkamp</div><div class="rl">Chairman, Yalla Limited · Bangkok</div></div><span class="tagi t-amb" style="margin-left:auto">warm</span></div>
+        <div class="meta">Fit 7/10 · Expressive · Authority Flip</div>
+        <div style="font-size:13px;color:var(--gray-text)">Signal: 7 years as Chairman, works exclusively with UHNWI, family offices, and private corporations on real estate and tokenization.</div>
+        <div class="dm"><b>Connection:</b> Dereck, working exclusively with UHNWI and family offices for 7 years is a different kind of pressure than most realise. I work with leaders at that level on the part that's rarely discussed. Would like to connect.</div>
+        <details><summary>Full 5-message sequence</summary>
+          <div class="seqitem"><div class="seqlabel">2. Icebreaker</div>Seven years as Chairman, working only with UHNWI and family offices. That's a quiet world most people never see inside. What's the hardest part of operating there?</div>
+          <div class="seqitem"><div class="seqlabel">3. Value-add (day 2-3)</div>RWA tokenization plus real estate plus restructuring is a wide remit for one chair. Which of those three takes up the most of your actual headspace?</div>
+          <div class="seqitem"><div class="seqlabel">4. Pivot (day 5-7)</div>Dereck, different angle. 30 years in global business development, what's one assumption about wealth you no longer hold?</div>
+          <div class="seqitem"><div class="seqlabel">5. Clean exit (day 10-12)</div>I'll leave that with you, Dereck. If it ever resurfaces, I'm here. Wishing Yalla a strong run.</div>
+        </details>
+      </div>
+
+      <div class="pcard">
+        <div class="ph"><div><div class="nm">Anita Srisakulchawla</div><div class="rl">Founder, ASC Interior Co., Ltd. · Bangkok</div></div><span class="tagi t-amb" style="margin-left:auto">warm</span></div>
+        <div class="meta">Fit 7/10 · Amiable · Peer Opener</div>
+        <div style="font-size:13px;color:var(--gray-text)">Signal: Founded ASC Interior in 2003, 22+ years running an award-winning hospitality interior design firm in Bangkok.</div>
+        <div class="dm"><b>Connection:</b> Anita, 22 years running ASC Interior since 2003 is real staying power in a fast-changing industry. I work with founders in Bangkok on what it takes to keep going that long. Would like to connect.</div>
+        <details><summary>Full 5-message sequence</summary>
+          <div class="seqitem"><div class="seqlabel">2. Icebreaker</div>Twenty-two years running ASC Interior. What's changed the most about Bangkok hospitality design since you started in 2003?</div>
+          <div class="seqitem"><div class="seqlabel">3. Value-add (day 2-3)</div>Award-winning work over two decades doesn't happen without a few projects that nearly broke you. Is there one that still stands out?</div>
+          <div class="seqitem"><div class="seqlabel">4. Pivot (day 5-7)</div>Anita, different question. After 22 years, what part of running ASC still excites you the same way it did at the start?</div>
+          <div class="seqitem"><div class="seqlabel">5. Clean exit (day 10-12)</div>I'll leave that with you, Anita. Door's open whenever. Wishing ASC continued success.</div>
+        </details>
+      </div>
+
+      <div class="pcard">
+        <div class="ph"><div><div class="nm">Edwin Schaafsma</div><div class="rl">Board Member, Easyship · Thailand</div></div><span class="tagi t-grn" style="margin-left:auto">hot</span></div>
+        <div class="meta">Fit 9/10 · Amiable · Peer Opener</div>
+        <div style="font-size:13px;color:var(--gray-text)">Signal: Built and sold multiple companies with his wife, now writes openly about financial strategy for "more time and happiness," chose Thailand for the freedom it gives them. Strongest language match to your own positioning of any prospect on this list.</div>
+        <div class="dm"><b>Connection:</b> Edwin, building and selling companies with your wife, then choosing Thailand for the freedom it gives you both, that's a rare order to do things in. I work with people exactly on that intersection of business and a free life. Would like to connect.</div>
+        <details><summary>Full 5-message sequence</summary>
+          <div class="seqitem"><div class="seqlabel">2. Icebreaker</div>You and your wife built and sold several companies, then moved to Thailand for freedom over more building. What made you choose freedom first?</div>
+          <div class="seqitem"><div class="seqlabel">3. Value-add (day 2-3)</div>I remember meeting people who had the money but never gave themselves permission to stop and enjoy it. Sounds like you and your wife did the opposite. What was the moment that shifted that for you?</div>
+          <div class="seqitem"><div class="seqlabel">4. Pivot (day 5-7)</div>Edwin, different question. Investing in property, stocks, crypto, and yourselves, which one of those actually changed your mindset the most?</div>
+          <div class="seqitem"><div class="seqlabel">5. Clean exit (day 10-12)</div>I'll leave that with you, Edwin. If you ever want to compare notes on the mindset side, I'm here. Enjoy the free life you built.</div>
+        </details>
+      </div>
+
+      <div class="pcard">
+        <div class="ph"><div><div class="nm">James Wearing-Smith</div><div class="rl">Founder &amp; President, Stark Networks · Bangkok</div></div><span class="tagi t-amb" style="margin-left:auto">warm</span></div>
+        <div class="meta">Fit 6/10 · Expressive · Pattern Interrupt</div>
+        <div style="font-size:13px;color:var(--gray-text)">Signal: Runs a private family office and describes himself as actor, producer, angel investor, and humanitarian, 8+ years into Stark Networks.</div>
+        <div class="dm"><b>Connection:</b> James, family office, actor, producer, angel investor, and humanitarian is an unusual combination to hold at once. I work with people juggling exactly that many identities. Would like to connect.</div>
+        <details><summary>Full 5-message sequence</summary>
+          <div class="seqitem"><div class="seqlabel">2. Icebreaker</div>Private family office, actor, producer, angel investor, humanitarian. Which one of those actually keeps you up at night the most?</div>
+          <div class="seqitem"><div class="seqlabel">3. Value-add (day 2-3)</div>8 years running Stark Networks while wearing that many hats takes real range. What's the hat you put on least often these days?</div>
+          <div class="seqitem"><div class="seqlabel">4. Pivot (day 5-7)</div>James, different angle. Of everything you do, which one would you keep if you could only keep one?</div>
+          <div class="seqitem"><div class="seqlabel">5. Clean exit (day 10-12)</div>I'll leave that with you, James. Door's open whenever. Good luck with Stark Networks.</div>
+        </details>
+      </div>
+
+    </div>
+
+    <div class="note">Open your highest-signal prospect first: <b>Edwin Schaafsma</b>. His own language already mirrors your positioning, business built, freedom chosen, mindset credited as the turning point. Every DM here is a draft. You send, after you read it.</div>
+
+  </div>
+  <footer>The brain thinks. The team works. You approve. · <b>Built by Daniel Paul · Purely Personal</b></footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script>
+    window.addEventListener('load',function(){
+      if(!window.gsap)return; gsap.registerPlugin(ScrollTrigger);
+      gsap.from('.ohead',{y:26,opacity:0,scale:.98,duration:.7,ease:'power3.out'});
+      gsap.from('.ohead h1',{y:14,opacity:0,duration:.7,delay:.12,ease:'power3.out'});
+      gsap.from('.pcard,.stat,.note',{y:20,opacity:0,duration:.55,stagger:.06,ease:'power2.out',scrollTrigger:{trigger:'.doc',start:'top 85%'}});
+      gsap.utils.toArray('.count').forEach(function(el){
+        var to=+el.dataset.to,o={v:0};
+        gsap.to(o,{v:to,duration:1.4,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 92%'},onUpdate:function(){el.textContent=Math.round(o.v).toLocaleString();}});
+      });
+    });
+  </script>
+</body>
+</html>
